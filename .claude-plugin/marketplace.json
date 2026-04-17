@@ -22,6 +22,12 @@
       "category": "Infrastructure"
     },
     {
+      "name": "aomi",
+      "source": "./skills/aomi",
+      "description": ">-",
+      "category": "AI Agents"
+    },
+    {
       "name": "aptos",
       "source": "./skills/aptos",
       "description": "Aptos Move-based L1 development — Move modules with global storage, resource accounts, Aptos SDK (@aptos-labs/ts-sdk), Coin standard, Token V2 (Digital Assets), view functions, multi-agent transactions, gas estimation, and Block-STM parallel execution.",
@@ -493,7 +499,7 @@
       "name": "solidity-auditor",
       "source": "./skills/solidity-auditor",
       "description": "Security audit of Solidity code while you develop. Trigger on \"audit\", \"check this contract\", \"review for security\". Modes - default (full repo), DEEP (+ adversarial reasoning), or a specific filename.",
-      "category": "Security"
+      "category": "Uncategorized"
     },
     {
       "name": "solidity-security",
